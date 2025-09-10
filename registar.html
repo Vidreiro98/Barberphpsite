@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cssgrid.css">
+    <title>Document</title>
+</head>
+<body>
+    <section id="Regist_form" class="container">
+    <h2>Registar</h2>
+    <form id="contact-form" action="Verify_email.php" method="POST">
+        <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <small id="feedbackEmail" style="display: none;"></small>
+        </div>
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+            <small id="feedback" style="display: none;">Senha muito fraca</small>
+        </div>
+        <div class="form-group">
+            <label for="contacto">Telefone</label>
+            <textarea id="contacto" name="contacto" ></textarea>
+        </div>
+        <div class="form-group">
+             <label>
+                <input type="checkbox" id="termos" required> Aceito os <a href="termos_condicoes.html" target="_blank">termos e condições</a>
+            </label>
+        </div>
+        <div>
+            <captcha></captcha>
+        </div>
+        <button type="submit"  >Send</button> 
+    </form>
+</section>
+
+<script>
+document.getElementById("password").addEventListener("input", function () {
+    const password = this.value;
+    const feedback = document.getElementById("feedback");
+
+    // exemplo simples de validação
+    feedback.style.display = "inline";
+
+if (password.length < 6) {
+    feedback.textContent = "Muito curta";
+    feedback.style.color = "red";
+} else {
+    feedback.textContent = "Boa senha";
+    feedback.style.color = "green";
+}
+
+});
+
+document.getElementById("email").addEventListener("input",function(){
+    const email= this.value;
+    const feedbackEmail =document.getElementById("feedbackEmail");
+    feedbackEmail.style.display = "inline";
+
+    if (!email.includes("@")) {
+    feedbackEmail.textContent = "Email inválido";
+    feedbackEmail.style.color= "red";
+}else{
+    feedbackEmail.textContent = "Email válido";
+    feedbackEmail.style.color= "green";
+}
+
+})
+
+
+</script>
+</body>
+</html>

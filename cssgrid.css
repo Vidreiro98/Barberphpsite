@@ -1,0 +1,724 @@
+
+
+body {
+    
+    padding-top:120px;
+    box-sizing: border-box;
+}
+
+nav {
+  display: block;
+}
+
+nav ul {
+
+  list-style: none;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  grid-auto-flow: column;  /* itens em linha */
+  grid-auto-columns: max-content; /* cada coluna do tamanho do conteúdo */
+  gap: 10px;
+         /* para scroll horizontal se necessário */
+  white-space: nowrap;     /* evita quebra de linha */
+}
+
+nav li a img {
+  width: 70px;
+  height: 70px;
+  border-radius: 5px;
+  display: block;
+  transition: transform 0.2s;
+}
+header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr; /* Esquerda - Centro - Direita */
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 98%;
+  background: #fff; /* ou #222 se quiseres escuro */
+  padding: 10px 30px;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  height: 100px; /* altura consistente */
+}
+
+nav li a:hover img {
+  transform: scale(1.1);
+}
+/* tamanho do logotipo */
+.logo {
+  height: 150px;   /* ajusta para o tamanho desejado */
+  width: auto;    /* mantém proporção */
+  cursor: pointer;
+  object-fit: contain; /* garante que a imagem se ajuste sem distorcer */
+  display: block; /* remove display inválido */
+}
+
+
+/* Blocos de texto index */
+.bloco-estilizado {
+    max-width: 65%;
+    margin: 0 auto;
+    padding: 30px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #333;
+    display: flex;
+  align-items: center;
+  gap: 20px;
+  }
+  /* titulo de bloco de texto index */
+  .bloco-estilizado h2 {
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    color: #222;
+    font-weight: 700;
+  }
+  /* texto de bloco de texto index */
+  .bloco-estilizado p {
+    margin-bottom: 20px;
+    font-size: 1.15rem;
+  }
+  /*imagem dentro do bloco de texto index */
+  .bloco-imagem {
+    width: 30%;
+   height: 600px;
+    object-fit: cover;
+    margin: 30px auto;
+    display: block;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+.Bloco-contacto {  /*index */
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    border-radius: 10px;
+    color:  white;
+}
+
+#Contactos {/*index*/
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+#Contactos img {/*index */
+  width: 50%;
+  padding-left: 10%;
+}
+
+#Contactos .bloco-estilizado-contacto {/*index */
+  width: 20%;
+}
+
+.bloco-estilizado-contacto {/*index */
+    max-width: 65%;
+    margin: 0 auto;
+    padding: 30px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: white;
+  }
+/* CARD RETAINER /////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+    .card {
+  display: flex;
+  flex-direction: row; /* distribuir horizontalmente */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin: 15px 0;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  background-color: #ffffff;
+  max-width: 70%;
+  
+}
+
+.card_image {
+  flex: 0 0 30%; /* largura fixa de 30% */
+  max-width: 30%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f4f4;
+}
+
+.card_image img {
+  width: 100%;
+  height: auto;
+  object-fit: contain; /* mantém a proporção da imagem */
+  display: block;
+}
+
+.card-content {
+  flex: 1; /* ocupa o resto do espaço (70%) */
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width:70%;
+  
+}
+
+/* Para organizar o conteúdo em "lista" vertical, podemos usar margens ou gaps */
+.card-content h2 {
+  margin: 0 0 6px 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.card-content p {
+  margin: 0;
+  line-height: 1.4;
+  font-size: 1rem;
+  color: #333;
+}
+
+.card-content h3 {
+  margin: 15px 0 5px 0;
+  font-size: 1.1rem;
+  color: #555;
+  font-weight: 600;
+}
+
+/* Links */
+.card-content a {
+  text-decoration: none;
+  color: #007bff;
+  margin-right: 10px;
+  font-weight: 500;
+}
+
+.card-content a:hover {
+  text-decoration: underline;
+}
+/* calendario  /////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* style.css */
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+#calendar-section {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.calendar-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    margin-bottom: 15px;
+}
+
+.calendar-navigation h3 {
+    margin: 0;
+    font-size: 1.2em;
+    align-items: center;
+}
+
+
+.calendar {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+.calendar th, .calendar td {
+    width: calc(100% / 7);
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #eee;
+}
+
+.calendar th {
+    background-color: #e0e0e0;
+    font-weight: bold;
+}
+
+.calendar td {
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.calendar td.empty {
+    background-color: #f0f0f0;
+    cursor: default;
+}
+
+.calendar td.day:hover {
+    background-color: #e6f7ff;
+}
+
+.calendar td.day-off {
+    background-color: #ffe6e6; /* Light red for weekends/holidays */
+    color: #cc0000;
+}
+
+.calendar td.today {
+    background-color: #d1ecf1; /* Light blue for today */
+    border: 2px solid #007bff;
+    font-weight: bold;
+}
+
+.calendar td.next-month {
+    background-color: #e0e0e0; /* Slightly darker for next month days */
+    color: #666;
+}
+
+.calendar td.selected {
+    background-color: #007bff;
+    color: white;
+    border: 2px solid #0056b3;
+}
+
+/* Timeslot Section */
+#timeslot-section {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    min-width: 300px; /* Adjust as needed */
+}
+
+#timeslot-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+#timeslot-table th,
+#timeslot-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+#timeslot-table th {
+    background-color: #e0e0e0;
+}
+
+#timeslot-table button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#timeslot-table button:hover {
+    background-color: #218838;
+}
+
+#confirm-appointment {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 1.1em;
+}
+
+#confirm-appointment:hover {
+    background-color: #0056b3;
+}
+/* calendario fim/////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+/* CARD RETAINER /////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+
+nav#mobile-menu {
+  display: block; /* garante que aparece no desktop */
+  position: static; /* posição normal */
+  transform: none; /* sem deslocamento */
+  width: 100%;
+  height: auto;
+  box-shadow: none;
+}
+nav#mobile-menu ul.menu {
+  flex-direction: row;
+  justify-content: center;
+  padding: 0;
+}
+
+#mobile-menu {
+  display: none;
+}
+
+
+/* Responsivo: vertical no telemóvel */
+@media (max-width: 768px) {
+
+   #mobile-menu {
+    display: block;
+    transform: translateX(-100%);
+    }
+
+  nav#mobile-menu {
+  
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 70px;
+  height: 100vh;
+  background-color: white;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  z-index: 999;
+  }
+
+
+  nav#mobile-menu.active {
+    transform: translateX(0); /* mostra o menu */
+  }
+
+  nav#mobile-menu ul.menu {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 10px;
+    gap: 10px;
+  }
+
+  nav ul.menu {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 100px;
+    gap: 10px;
+  }
+
+  body {
+    padding-top: 120px; /* menos espaço no topo */
+  }
+
+  header {
+       display: grid;
+        grid-template-columns: 1fr auto 1fr; /* 3 colunas */
+        height: 100px;
+    align-items: center;
+    justify-content: space-between;
+    background: #222;
+    padding: 10px 20px;
+    color: white;
+    position: fixed;
+    z-index: 10;
+    
+  }
+
+  
+
+  .logo {
+    width: 60px;
+    cursor:pointer;
+  }
+
+  section.bloco-estilizado {
+    flex-direction: column;
+    padding: 20px 10px;
+    max-width: 95%;
+  }
+
+  .bloco-estilizado video,
+  .bloco-estilizado .bloco-imagem {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .bloco-estilizado div {
+    width: 100% !important;
+  }
+
+  .bloco-estilizado h2 {
+    font-size: 1.5rem;
+  }
+
+  .bloco-estilizado p {
+    font-size: 1rem;
+  }
+
+  .Bloco-contacto {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 10px;
+  }
+
+  .Bloco-contacto img {
+    width: 80%;
+    padding: 0;
+    margin: 0 auto 20px;
+  }
+
+  .bloco-estilizado-contacto {
+    width: 100%;
+    padding: 10px;
+  }
+
+
+
+/* card contente*/
+  .card-content {
+    flex-direction: column;
+  }
+  
+  .image-container {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .image-container img {
+    width: 100%;
+  }
+  
+  .text-content {
+    width: 100%;
+  }
+
+   #Contactos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #Contactos img {
+    width: 100%;
+    padding-left: 0;
+  }
+
+  #Contactos .bloco-estilizado-contacto {
+    width: 90%;
+    text-align: left;
+  }
+}
+
+.video-container .video-button {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    color: #000;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+.video-container .video-button:hover {
+    background-color: #f0f0f0;
+}
+
+
+/* Coluna esquerda */
+.header-left {
+  justify-self: start;
+}
+
+/* Coluna centro */
+.header-center {
+  justify-self: center;
+}
+
+/* Coluna direita */
+.header-right {
+  justify-self: end;
+}
+
+/* Logo */
+.logo {
+  height: 60px;
+  width: auto;
+  cursor: pointer;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  background: #fff;
+  min-width: 180px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  z-index: 1000;
+}
+
+.dropdown-content li {
+  list-style: none;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px 15px;
+  color: #333;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background: #f0f0f0;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown-user-icon {
+  width: 50px;
+  height: 50px;
+  
+}
+.header-menu-icon {
+  width: 50px;
+  cursor: pointer;
+}
+
+.header-menu {
+    display: none;
+    position: absolute;
+    top: 120px;
+    left: 0;
+    background: #fff;
+    border: 1px solid #ccc;
+    width: 200px;
+    z-index: 1000;
+}
+.header-menu.active {
+    display: block;
+}
+.header-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.header-menu li {
+    border-bottom: 1px solid #eee;
+}
+.header-menu li a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: #333;
+    justify-content: center;
+}
+
+.login-container {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* centraliza horizontalmente */
+    align-items: center;     /* centraliza verticalmente */
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    font-family: 'Arial', sans-serif;
+    flex-direction: column;
+    
+}
+
+.login-container h2 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+/* Estilo do formulário */
+.login-form {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+}
+
+/* Estilo dos labels */
+.login-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+    text-align: left;
+}
+
+/* Estilo dos inputs */
+.login-form input[type="email"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.login-form input[type="email"]:focus,
+.login-form input[type="password"]:focus {
+    border-color: #2575fc;
+    box-shadow: 0 0 8px rgba(37, 117, 252, 0.5);
+    outline: none;
+}
+
+/* Estilo do botão */
+.login-form input[type="submit"] {
+    background-color: #2575fc;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    width: 100%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.login-form input[type="submit"]:hover {
+    background-color: #6a11cb;
+    transform: translateY(-2px);
+}
+
+/* Pequeno detalhe: link de esquecimento de senha (opcional) */
+.login-form a {
+    display: block;
+    margin-top: 15px;
+    color: #2575fc;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login-form a:hover {
+    text-decoration: underline;
+}
+
+.login-registar :hover {
+    text-decoration: underline;
+    color: orangered;
+}
+
+
+
